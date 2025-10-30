@@ -1,0 +1,1 @@
+main:- write('This is test').
